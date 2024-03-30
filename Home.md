@@ -1,6 +1,5 @@
-# Boilerplate
+# Introduction
 Welcome to the TJ-Documentation wiki!
-Generic means nothing specific, not a gen-something guy named Eric.
-## Some more stuff
-Enough for now
 
+## Details
+This is a sandbox for now, mostly trying to learn git and gitHub through practice as part of improving API documentation skills.
